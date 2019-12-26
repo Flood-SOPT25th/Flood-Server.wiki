@@ -1,4 +1,4 @@
-## 구독 서비스 상세 페이지
+## 그룹 카테고리 조회
 > Context-type : application/json
 
 ```http
