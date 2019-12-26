@@ -9,9 +9,7 @@ GET /post/top
 []()
 **Reqest**   
 ```json
-{  
 
-}
 ```
 \
 []()
