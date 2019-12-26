@@ -41,7 +41,7 @@ GET /post/top
                 "groupCode": "1234",
                 "_somethingElse": 1
             },
-{
+            {
                 "postImages": [
                     "https://flood-master.s3.ap-northeast-2.amazonaws.com/1577096580808.jpg"
                 ],
@@ -60,7 +60,7 @@ GET /post/top
                 "groupCode": "1234",
                 "_somethingElse": 1
             }, ...
- }
+ ]
 }
 ```
 > Fail : 409
