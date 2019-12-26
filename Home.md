@@ -12,5 +12,5 @@
 []()
 **게시물 업로드**
 ```
-|__ 게시물 업로드
+- [게시물 업로드](https://github.com/Flood-SOPT25th/Flood-Server/wiki/post_upload)
 ```
