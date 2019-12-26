@@ -1,4 +1,4 @@
-## 구독 서비스 상세 페이지
+## Top3 피드 조회
 > Context-type : application/json
 
 ```http
