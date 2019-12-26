@@ -3,11 +3,11 @@
 \
 []()
 **Main 피드 화면**
-```
-|__ 해당 조직의 카테고리
-|__ Top3 게시물
-|__ 전체 게시물
-```
+
+- [해당 조직의 카테고리](https://github.com/Flood-SOPT25th/Flood-Server/wiki/post_pid)
+- Top3 게시물
+- 전체 게시물
+
 \
 []()
 **게시물 업로드**
