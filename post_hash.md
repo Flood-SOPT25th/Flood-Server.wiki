@@ -16,7 +16,9 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImVoZGduczE3NjZ
 
 > query
 ```
-category : "it"
+category : "it" # 해당 카테고리
+page : 0    # 시작페이지
+limit : 10  # 다음페이지
 ```
 \
 []()
