@@ -30,4 +30,4 @@
 - [해당 북마크된 게시물 리스트 조회](https://github.com/Flood-SOPT25th/Flood-Server/wiki/bookmark_detail)
 - [게시물 북마크 추가](https://github.com/Flood-SOPT25th/Flood-Server/wiki/bookmark_add)
 - [게시물 북마크 취소](https://github.com/Flood-SOPT25th/Flood-Server/wiki/bookmark_cancel)
-
+- [북마크 카테고리 추가 수정 삭제](https://github.com/Flood-SOPT25th/Flood-Server/wiki/bookmark_modify)
