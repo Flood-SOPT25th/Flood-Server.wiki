@@ -70,13 +70,6 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImVoZGduczE3NjZ
     "data": "rank"
 }
 ```
-> Fail : 400
-```json
-{
-    "message": "필요한 정보를 모두 입력하세요.",
-    "data": "rank"
-}
-```
 > Fail : 401
 ```json
 {
