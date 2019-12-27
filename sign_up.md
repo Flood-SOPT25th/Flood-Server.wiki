@@ -17,7 +17,9 @@ POST /auth/signup
         "phone":"010-5737-6333",
         "rank":"PM",
         "groupCode":"R2M8l5e05906e",
-        "checked":"true"
+        "checked":"true",
+        "question":"가장 좋아하는 영화는?",
+        "answer":"아가씨"
 }
 ```
 \
@@ -56,7 +58,7 @@ name 과 groupImage 정보가 입력이 안되었을때.
 ```
 
 > Fail: 500 
-```
+```json
 {
     "message": "server error",
     "err": {
