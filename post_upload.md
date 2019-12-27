@@ -20,7 +20,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImVoZGduczE3NjZ
  "images" : 이미지 10개까지,
  "url" : "http://techneedle.com/archives/37982",
  "category" : "marketing",
- "content" : "오늘은 내가 짜파게티 요리사"
+ "postContent" : "오늘은 내가 짜파게티 요리사"
 }
 ```
 \
