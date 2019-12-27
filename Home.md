@@ -13,8 +13,6 @@
 - [로그인](https://github.com/Flood-SOPT25th/Flood-Server/wiki/sign_in)
 - [조직 생성](https://github.com/Flood-SOPT25th/Flood-Server/wiki/organization)
 
-
-
 \
 []()
 **게시물 업로드**
@@ -31,3 +29,9 @@
 - [게시물 북마크 추가](https://github.com/Flood-SOPT25th/Flood-Server/wiki/bookmark_add)
 - [게시물 북마크 취소](https://github.com/Flood-SOPT25th/Flood-Server/wiki/bookmark_cancel)
 - [북마크 카테고리 추가 수정 삭제](https://github.com/Flood-SOPT25th/Flood-Server/wiki/bookmark_modify)
+
+\
+[]()
+**댓글**
+
+- [댓글 추가(대댓글)](https://github.com/Flood-SOPT25th/Flood-Server/wiki/comment_add)
