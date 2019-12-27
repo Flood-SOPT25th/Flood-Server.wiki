@@ -25,25 +25,25 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImVoZGduczE3NjZ
             {
                 "categoryName": "all",
                 "thumb": "https://flood-master.s3.ap-northeast-2.amazonaws.com/1577096580808.jpg",
-                "count": 0
+                "count": 6
             },
             {
                 "category_id": "5e05b94a6e715e62f32dfc59",
                 "categoryName": "it",
                 "thumb": "https://flood-master.s3.ap-northeast-2.amazonaws.com/1577096580808.jpg",
-                "count": 0
+                "count": 2
             },
             {
                 "category_id": "5e05b9406e715e62f32dfc58",
                 "categoryName": "marketing",
                 "thumb": "https://flood-master.s3.ap-northeast-2.amazonaws.com/1577096580808.jpg",
-                "count": 0
+                "count": 1
             },
             {
                 "category_id": "5e05b9116e715e62f32dfc56",
                 "categoryName": "ho2ho",
                 "thumb": "",
-                "count": 0
+                "count": 3
             }
         ]
     }
