@@ -5,11 +5,14 @@
 **Main 피드 화면**
 
 - [해당 조직의 카테고리](https://github.com/Flood-SOPT25th/Flood-Server/wiki/group_category)
-- [Top3 게시물](https://github.com/Flood-SOPT25th/Flood-Server/wiki/post_top3)
-- [전체 게시물](https://github.com/Flood-SOPT25th/Flood-Server/wiki/post_pid)
+- [Top3 게시물 조회](https://github.com/Flood-SOPT25th/Flood-Server/wiki/post_top3)
+- [전체 게시물 조회](https://github.com/Flood-SOPT25th/Flood-Server/wiki/post_pid)
+- [해당 카테고리 게시물 조회](https://github.com/Flood-SOPT25th/Flood-Server/wiki/post_hash)
 - [회원 가입](https://github.com/Flood-SOPT25th/Flood-Server/wiki/sign_up)
 - [로그인](https://github.com/Flood-SOPT25th/Flood-Server/wiki/sign_in)
 - [조직 생성](https://github.com/Flood-SOPT25th/Flood-Server/wiki/organization)
+
+
 
 \
 []()
