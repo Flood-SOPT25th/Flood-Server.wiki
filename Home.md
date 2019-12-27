@@ -22,3 +22,10 @@
 - [해당 조직의 카테고리](https://github.com/Flood-SOPT25th/Flood-Server/wiki/group_category)
 - [게시물 업로드](https://github.com/Flood-SOPT25th/Flood-Server/wiki/post_upload)
 
+\
+[]()
+**북마크**
+
+- [유저 북마크 목록 조회](https://github.com/Flood-SOPT25th/Flood-Server/wiki/bookmark_list)
+- [게시물 업로드](https://github.com/Flood-SOPT25th/Flood-Server/wiki/post_upload)
+
