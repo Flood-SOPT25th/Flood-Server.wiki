@@ -17,7 +17,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImVoZGduczE3NjZ
 \
 []()
 **Response**
-> Sucess
+> Success
 ```json 
 {
     "message": "사용자 정보 읽기 성공",
