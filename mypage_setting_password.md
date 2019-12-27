@@ -28,7 +28,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImVoZGduczE3NjZ
 \
 []()
 **Response**
-> Sucess
+> Success
 ```json 
 {
     "message": "비밀번호 업데이트 성공",
