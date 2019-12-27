@@ -1,0 +1,50 @@
+## 그룹 카테고리 조회
+> Context-type : application/json
+
+```http
+POST /auth/signin
+```
+
+\
+[]()
+**Reqest**   
+```json
+{
+	"email":"test",
+	"password":"123123"
+}
+```
+\
+[]()
+**Response**
+> Sucess
+```json 
+{
+    "message": "로그인 완료",
+    "data": {
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRlc3QiLCJuYW1lIjoi66Gc6re47J247YWM7Iqk7Yq4IiwiaWF0IjoxNTc3NDE4MTc4LCJleHAiOjE1ODAwMTAxNzgsImlzcyI6IkZsb29kU2VydmVyIn0.SbPGNWdU6ieKuWQUUILF50-c5oEVtZ9zWn5LWt7edag",
+        "refreshToken": "AVMT1QOq2aeCtVcC0vItrvJNSWezWWEnyrVSO5wxi4c5tredV5jrIZrrHn5dzo9OdxynzmJBzeYIUxrDK9NqQ63dSb1TwnE7H91Hr7VGW4gpdRi0Ub4PaCEjWr7xcBRPVjGr6D2kludDHGhb2tf6WVEfj2pFJBIF14TTqzrnHzycX96RpfsNMIDGm6BXCEs83ZnrFvZCzwQhYah7krlquL1FYKc1fNgOOx6vow69jlM6idaxQvBO8BbmKLsFzbjj"
+    }
+}
+```
+> Fail : 403 아이디 불일치
+```json
+{
+    "message": "존재하지 않는 계정 입니다."
+}
+```
+> Fail : 403 비밀번호 불일치
+```json
+{
+    "message": "비밀번호가 다릅니다."
+}
+```
+> Fail: 500
+```
+{
+  "message": "server error",
+  "data": {
+
+  }
+}
+```
