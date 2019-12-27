@@ -2,7 +2,7 @@
 > Context-type : application/json
 
 ```http
-GET /post
+GET /post/bookmark/detail
 ```
 
 \
@@ -16,8 +16,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImVoZGduczE3NjZ
 
 > query
 ```
-page : 0    # 시작페이지
-limit : 10  # 다음페이지
+category : "IT모음" # 북마크 카테고리 명
 ```
 \
 []()
