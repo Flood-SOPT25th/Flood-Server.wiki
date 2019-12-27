@@ -39,9 +39,7 @@ GET /group/category
 > Fail: 500
 ```
 {
-  "message": "server error",
-  "data": {
-
-  }
+    "message": "server error",
+    "data": {}
 }
 ```
