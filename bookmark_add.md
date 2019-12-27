@@ -2,7 +2,7 @@
 > Context-type : application/json
 
 ```http
-post /post/bookmark/add
+POST /post/bookmark/add
 ```
 
 \
