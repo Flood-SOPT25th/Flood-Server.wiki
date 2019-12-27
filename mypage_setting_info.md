@@ -79,9 +79,6 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImVoZGduczE3NjZ
 > Fail: 500
 ```json
 {
-  "message": "server error",
-  "data": {
-
-  }
+  "message": "server error"
 }
 ```
