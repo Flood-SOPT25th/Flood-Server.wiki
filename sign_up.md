@@ -40,18 +40,26 @@ name 과 groupImage 정보가 입력이 안되었을때.
     "data": "email,password"
 }
 ```
-> Fail: 500 존재하는 아이디
+> Fail : 409 duplication email
+이메일이 중복일때
+```json
+{
+    "message": "이미 존재하는 이메일 입니다."
+}
+```
+> Fail : 403 
+유효하지 않는 그룹 코드
+```json
+{
+    "message": "유효하지 않는 그룹 코드입니다."
+}
+```
+
+> Fail: 500 
 ```
 {
-    "message": "회원가입 실패",
+    "message": "server error",
     "err": {
-        "err": {
-            "driver": true,
-            "name": "MongoError",
-            "index": 0,
-            "code": 11000,
-            "errmsg": "E11000 duplicate key error collection: flood.users index: email_1 dup key: { : \"JungJae@gmail.com\" }"
-        }
     }
 }
 ```
