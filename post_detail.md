@@ -1,4 +1,4 @@
-## 게시물 전체 피드
+## 해당 게시물 조회 및 조회수 증가
 > Context-type : application/json
 
 ```http
