@@ -1,4 +1,4 @@
-## 구독 서비스 상세 페이지
+## 포스트 업로드
 > Context-type : multipart/form-data
 
 ```http
