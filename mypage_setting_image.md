@@ -25,7 +25,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImVoZGduczE3NjZ
 \
 []()
 **Response**
-> Sucess
+> Success
 ```json 
 {
     "message": "프로필 사진 업데이트 완료",
