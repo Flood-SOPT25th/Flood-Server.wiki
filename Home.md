@@ -8,7 +8,7 @@
 - [Top3 게시물 조회](https://github.com/Flood-SOPT25th/Flood-Server/wiki/post_top3)
 - [전체 게시물 조회](https://github.com/Flood-SOPT25th/Flood-Server/wiki/post_pid)
 - [해당 카테고리 게시물 조회](https://github.com/Flood-SOPT25th/Flood-Server/wiki/post_hash)
-- [해당 게시물 조회수 증가](https://github.com/Flood-SOPT25th/Flood-Server/wiki/post_count)
+- [해당 게시물 클릭시 조회](https://github.com/Flood-SOPT25th/Flood-Server/wiki/post_detail)
 - [회원 가입](https://github.com/Flood-SOPT25th/Flood-Server/wiki/sign_up)
 - [로그인](https://github.com/Flood-SOPT25th/Flood-Server/wiki/sign_in)
 - [조직 생성](https://github.com/Flood-SOPT25th/Flood-Server/wiki/organization)
