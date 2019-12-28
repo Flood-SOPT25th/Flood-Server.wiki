@@ -22,6 +22,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImVoZGduczE3NjZ
     "message": "그룹 카테고리 조회 성공",
     "data": {
         "category": [
+            "flood",
             "IT",
             "통신",
             "AI"
