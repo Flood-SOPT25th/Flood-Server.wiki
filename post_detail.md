@@ -82,6 +82,7 @@ idx : "5e034125e37c092b1b92e222"
             "postContent": "요",
             "url": "https://news.naver.com/main/read.nhn?mode=LSD&mid=shm&sid1=102&oid=079&aid=0003304759",
             "groupCode": "suk5b5e047712",
+            "bookmarked": true,
             "_somethingElse": 13
         }
     }
