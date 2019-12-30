@@ -40,10 +40,11 @@
 []()
 **마이페이지**
 1. 메인 페이지
- - [프로필설정 기본화면](https://github.com/Flood-SOPT25th/Flood-Server/wiki/mypage_setting_main)
+- [프로필설정 기본화면](https://github.com/Flood-SOPT25th/Flood-Server/wiki/mypage_setting_main)
+
 
 2. 프로필 수정 
- - [프로필설정 기본화면](https://github.com/Flood-SOPT25th/Flood-Server/wiki/mypage_setting_main)
- - [프로필설정 변경](https://github.com/Flood-SOPT25th/Flood-Server/wiki/mypage_setting_info)
- - [프로필설정 사진 변경](https://github.com/Flood-SOPT25th/Flood-Server/wiki/mypage_setting_image)
- - [프로필설정 비밀번호 변경](https://github.com/Flood-SOPT25th/Flood-Server/wiki/mypage_setting_password)
+	- [프로필설정 기본화면](https://github.com/Flood-SOPT25th/Flood-Server/wiki/mypage_setting_main)
+ 	- [프로필설정 변경](https://github.com/Flood-SOPT25th/Flood-Server/wiki/mypage_setting_info)
+ 	- [프로필설정 사진 변경](https://github.com/Flood-SOPT25th/Flood-Server/wiki/mypage_setting_image)
+ 	- [프로필설정 비밀번호 변경](https://github.com/Flood-SOPT25th/Flood-Server/wiki/mypage_setting_password)
