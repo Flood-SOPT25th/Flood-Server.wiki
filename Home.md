@@ -11,7 +11,7 @@
 - [해당 게시물 클릭시 조회](https://github.com/Flood-SOPT25th/Flood-Server/wiki/post_detail)
 - [회원 가입](https://github.com/Flood-SOPT25th/Flood-Server/wiki/sign_up)
 - [로그인](https://github.com/Flood-SOPT25th/Flood-Server/wiki/sign_in)
-- [조직 생성](https://github.com/Flood-SOPT25th/Flood-Server/wiki/organization)
+- [조직 생성](https://github.com/Flood-SOPT25th/Flood-Server/wiki/create_organization)
 
 \
 []()
