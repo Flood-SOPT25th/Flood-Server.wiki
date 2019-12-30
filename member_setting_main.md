@@ -41,12 +41,12 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImVoZGduczE3NjZ
     }
 }
 > Fail: 401
-```
+```json
 {
     "message": "admin계정이 아닙니다."
 }
 > Fail: 500
-```
+```json
 {
   "message": "server error",
   "data": {
