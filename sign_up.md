@@ -16,8 +16,6 @@ POST /auth/signup
         "name":"김정재",
         "phone":"010-5737-6333",
         "rank":"PM",
-        "groupCode":"R2M8l5e05906e",
-        "checked":"true",
         "question":"가장 좋아하는 영화는?",
         "answer":"아가씨"
 }
@@ -35,7 +33,7 @@ POST /auth/signup
 }
 ```
 > Fail : 400 missParameter
-name 과 groupImage 정보가 입력이 안되었을때.
+email 과 password 정보가 입력이 안되었을때.
 ```json
 {
     "message": "필수 정보를 입력하세요.",
@@ -47,13 +45,6 @@ name 과 groupImage 정보가 입력이 안되었을때.
 ```json
 {
     "message": "이미 존재하는 이메일 입니다."
-}
-```
-> Fail : 403 
-유효하지 않는 그룹 코드
-```json
-{
-    "message": "유효하지 않는 그룹 코드입니다."
 }
 ```
 
