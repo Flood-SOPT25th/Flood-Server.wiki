@@ -12,7 +12,7 @@ POST /auth/signup/organization
 > header
 ```
 Context-type :  multipart/form-data
-Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRlc3QyIiwibmFtZSI6Iu2FjOyKpO2KuCIsImlhdCI6MTU3NzczMzM3NiwiZXhwIjoxNTgwMzI1Mzc2LCJpc3MiOiJGbG9vZFNlcnZlciJ9.G_ReoJaq3gFw5CTLDAWWo_P4tD2gG3ce0_sgCnzLtzU
+Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRlc3QyIiwibmFtZSI6Iu2FjOyKpO2KuCIsImlhdCI6MTU3NzczNTc0NywiZXhwIjoxNTgwMzI3NzQ3LCJpc3MiOiJGbG9vZFNlcnZlciJ9.73D_6HAyX0gdp_LH0VY4G0v9M5-I455OgtcNLQfvtqY
 ```
 
 > body
@@ -21,7 +21,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRlc3QyIiwibmF
 	"image": 1개만,
         "name":"Flood",
         "phone":"010-5737-6333",
-        "department":"기획팀",
+        "department":"개발",
         "category":["IT", "디자인", "마케팅"]
 }
 ```
