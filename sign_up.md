@@ -1,4 +1,4 @@
-## 조직 생성
+## 회원 가입
 > Context-type :  multipart/form-data
 
 ```http
@@ -25,7 +25,7 @@ POST /auth/signup
 \
 []()
 **Response**
-> Sucess 
+> Success 
 ```json 
 {
     "message": "회원가입 완료",
