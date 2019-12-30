@@ -16,7 +16,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImVoZGduczE3NjZ
 
 > query
 ```
-category : "IT모음" # 북마크 카테고리 명
+category : "IT" # 북마크 카테고리 명
 ```
 \
 []()
