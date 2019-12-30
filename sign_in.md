@@ -27,13 +27,13 @@ POST /auth/signin
     }
 }
 ```
-> Fail : 403 아이디 불일치
+> Fail : 200 아이디 불일치
 ```json
 {
     "message": "존재하지 않는 계정 입니다."
 }
 ```
-> Fail : 403 비밀번호 불일치
+> Fail : 200 비밀번호 불일치
 ```json
 {
     "message": "비밀번호가 다릅니다."
