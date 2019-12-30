@@ -1,5 +1,5 @@
-## 그룹 카테고리 조회
-> Context-type : application/json
+## 로그인
+Context-type : application/json
 
 ```http
 POST /auth/signin
@@ -17,7 +17,7 @@ POST /auth/signin
 \
 []()
 **Response**
-> Sucess : 200 성공
+> Success : 200 성공
 ```json 
 {
     "message": "로그인 완료",
