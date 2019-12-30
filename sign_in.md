@@ -17,7 +17,7 @@ POST /auth/signin
 \
 []()
 **Response**
-> Sucess
+> Sucess : 200 성공
 ```json 
 {
     "message": "로그인 완료",
