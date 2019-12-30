@@ -2,6 +2,14 @@
 
 \
 []()
+**계정 가입 화면**
+- [회원 가입](https://github.com/Flood-SOPT25th/Flood-Server/wiki/sign_up)
+- [로그인](https://github.com/Flood-SOPT25th/Flood-Server/wiki/sign_in)
+- [조직 생성](https://github.com/Flood-SOPT25th/Flood-Server/wiki/create_organization)
+- [조직 가입](https://github.com/Flood-SOPT25th/Flood-Server/wiki/sign_in_organization)
+
+\
+[]()
 **Main 피드 화면**
 
 - [해당 조직의 카테고리](https://github.com/Flood-SOPT25th/Flood-Server/wiki/group_category)
@@ -9,9 +17,6 @@
 - [전체 게시물 조회](https://github.com/Flood-SOPT25th/Flood-Server/wiki/post_pid)
 - [해당 카테고리 게시물 조회](https://github.com/Flood-SOPT25th/Flood-Server/wiki/post_hash)
 - [해당 게시물 클릭시 조회](https://github.com/Flood-SOPT25th/Flood-Server/wiki/post_detail)
-- [회원 가입](https://github.com/Flood-SOPT25th/Flood-Server/wiki/sign_up)
-- [로그인](https://github.com/Flood-SOPT25th/Flood-Server/wiki/sign_in)
-- [조직 생성](https://github.com/Flood-SOPT25th/Flood-Server/wiki/create_organization)
 
 \
 []()
