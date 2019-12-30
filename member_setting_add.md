@@ -35,7 +35,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImVoZGduczE3NjZ
     }
 }
 ```
-> Fail: 401
+> Fail: 400
 ```json
 {
     "message": "추가할 계정이 없습니다."
