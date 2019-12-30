@@ -40,8 +40,8 @@
 []()
 **마이페이지**
 1. 메인 페이지
-- [프로필설정 기본화면](https://github.com/Flood-SOPT25th/Flood-Server/wiki/mypage_setting_main)
-
+	- [마이페이지 유저정보 및 내가올린 게시물](https://github.com/Flood-SOPT25th/Flood-Server/wiki/mypage_main_info)
+	- [유저 북마크 목록 조회](https://github.com/Flood-SOPT25th/Flood-Server/wiki/bookmark_list)
 
 2. 프로필 수정 
 	- [프로필설정 기본화면](https://github.com/Flood-SOPT25th/Flood-Server/wiki/mypage_setting_main)
