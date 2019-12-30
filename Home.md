@@ -48,6 +48,7 @@
  	- [프로필설정 변경](https://github.com/Flood-SOPT25th/Flood-Server/wiki/mypage_setting_info)
  	- [프로필설정 사진 변경](https://github.com/Flood-SOPT25th/Flood-Server/wiki/mypage_setting_image)
  	- [프로필설정 비밀번호 변경](https://github.com/Flood-SOPT25th/Flood-Server/wiki/mypage_setting_password)
+
 3. 조직설정
 	- [조직설정 기본화면](https://github.com/Flood-SOPT25th/Flood-Server/wiki/member_setting_main)
 	- [조직설정 Admin 계정추가](https://github.com/Flood-SOPT25th/Flood-Server/wiki/member_setting_add)
