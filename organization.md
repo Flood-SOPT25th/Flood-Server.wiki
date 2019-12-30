@@ -20,7 +20,7 @@ POST /auth/signup/organization
 \
 []()
 **Response**
-> Sucess 
+> Success :200
 ```json 
 {
     "message": "조직 생성 완료",
