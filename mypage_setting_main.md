@@ -23,12 +23,13 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImVoZGduczE3NjZ
     "message": "사용자 정보 읽기 성공",
     "data": {
         "user": {
+            "admin": true,
             "email": "ehdgns1766@gmail.com",
             "name": "이동훈",
             "phone": "01023897192",
             "rank": "사장",
             "groupCode": "suk5b5e047712",
-            "profileImage": "https://flood-master.s3.ap-northeast-2.amazonaws.com/1577407786754.png"
+            "profileImage": "https://flood-master.s3.ap-northeast-2.amazonaws.com/1577507225102.jpg"
         },
         "group": {
             "name": "LG"
