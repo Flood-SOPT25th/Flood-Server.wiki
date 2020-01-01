@@ -1,5 +1,5 @@
 ## 회원 가입
-> Context-type: application/x-www-form-urlencoded  
+> Context-type: application/json 
 
 ```http
 POST /auth/signup
@@ -21,24 +21,19 @@ POST /auth/signup
 \
 []()
 **Response**
-> Success 
+> Success :200
 ```json 
 {
-    "message": "회원가입 완료",
-    "data": {
-        "userEmail": "JungJae@gmail.com"
-    }
+    "message": "회원가입 완료"
 }
 ```
-> Fail : 400 missParameter
-email 과 password 정보가 입력이 안되었을때.
+> Fail : 200 정보들을 입력하지 않았을때
 ```json
 {
-    "message": "필수 정보를 입력하세요.",
-    "data": "email,password"
+    "message": "필수 정보를 입력하세요."
 }
 ```
-> Fail : 409 duplication email
+> Fail : 200 duplication email
 이메일이 중복일때
 ```json
 {
@@ -46,11 +41,11 @@ email 과 password 정보가 입력이 안되었을때.
 }
 ```
 
-> Fail : 409 duplication email
-연락처이 중복일때
+> Fail : 200 duplication phone number
+연락처가 중복일때
 ```json
 {
-    "message": "이미 존재하는 이메일 입니다."
+    "message": "이미 존재하는 연락처."
 }
 ```
 
