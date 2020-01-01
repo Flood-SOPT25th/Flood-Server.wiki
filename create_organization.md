@@ -11,14 +11,13 @@ POST /auth/signup/organization
 
 > header
 ```
-Context-type :  multipart/form-data
+Context-type :  application/json
 Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRlc3QyIiwibmFtZSI6Iu2FjOyKpO2KuCIsImlhdCI6MTU3NzczNTc0NywiZXhwIjoxNTgwMzI3NzQ3LCJpc3MiOiJGbG9vZFNlcnZlciJ9.73D_6HAyX0gdp_LH0VY4G0v9M5-I455OgtcNLQfvtqY
 ```
 
 > body
 ```json
 {
-	"image": 1개만,
         "name":"Flood",
         "phone":"010-5737-6333",
         "department":"개발",
@@ -40,8 +39,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRlc3QyIiwibmF
 name 과 groupImage 정보가 입력이 안되었을때.
 ```json
 {
-    "message": "모든 정보를 입력해 주세요",
-    "data": "name,groupImage"
+    "message": "모든 정보를 입력해 주세요"
 }
 ```
 > 409 : 조직에 가입되어있는 유저가 생성할때
