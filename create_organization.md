@@ -54,7 +54,6 @@ name 과 groupImage 정보가 입력이 안되었을때.
 > Fail: 500
 ```
 {
-    "message": "server error",
-    "data": {}
+    "message": "server error"
 }
 ```
