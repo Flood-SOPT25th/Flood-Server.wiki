@@ -27,6 +27,14 @@
 
 \
 []()
+**기업별 피드**
+
+- [기업 리스트](https://github.com/Flood-SOPT25th/Flood-Server/wiki/group_list)
+- [기업 클릭시 기업 정보](https://github.com/Flood-SOPT25th/Flood-Server/wiki/group_click_info)
+- [기업 카테고리 클릭시 피드](https://github.com/Flood-SOPT25th/Flood-Server/wiki/group_category_pid)
+
+\
+[]()
 **북마크**
 
 - [유저 북마크 목록 조회](https://github.com/Flood-SOPT25th/Flood-Server/wiki/bookmark_list)
