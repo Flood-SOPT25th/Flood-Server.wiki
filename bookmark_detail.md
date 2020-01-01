@@ -16,7 +16,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImVoZGduczE3NjZ
 
 > query
 ```
-category : "IT" # 북마크 카테고리 명
+category : "all" or "5e05b94a6e715e62f32dfc59" # all 혹은 _id
 ```
 \
 []()
