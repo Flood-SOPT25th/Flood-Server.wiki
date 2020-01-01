@@ -1,5 +1,5 @@
 ## 회원 가입
-> Context-type :  multipart/form-data
+> Context-type: application/x-www-form-urlencoded  
 
 ```http
 POST /auth/signup
@@ -10,14 +10,12 @@ POST /auth/signup
 **Reqest**   
 ```json
 {
-	"image": 1개만,
-        "email":"JungJae@gmail.com",
-        "password":"123123",
-        "name":"김정재",
-        "phone":"010-5737-6333",
-        "rank":"PM",
-        "question":"가장 좋아하는 영화는?",
-        "answer":"아가씨"
+	"email":"test123@gmail.com",
+	"password":"123123",
+	"name":"김테스트",
+	"phone":"010-2342-5212",
+	"question":"내가 나온 초등학교는?",
+	"answer":"석우초등학교"
 }
 ```
 \
@@ -42,6 +40,14 @@ email 과 password 정보가 입력이 안되었을때.
 ```
 > Fail : 409 duplication email
 이메일이 중복일때
+```json
+{
+    "message": "이미 존재하는 이메일 입니다."
+}
+```
+
+> Fail : 409 duplication email
+연락처이 중복일때
 ```json
 {
     "message": "이미 존재하는 이메일 입니다."
