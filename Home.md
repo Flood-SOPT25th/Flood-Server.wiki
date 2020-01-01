@@ -2,7 +2,7 @@
 
 \
 []()
-**계정 가입 화면**
+**계정 관리**
 - [회원 가입](https://github.com/Flood-SOPT25th/Flood-Server/wiki/sign_up)
 - [로그인](https://github.com/Flood-SOPT25th/Flood-Server/wiki/sign_in)
 - [조직 생성](https://github.com/Flood-SOPT25th/Flood-Server/wiki/create_organization)
