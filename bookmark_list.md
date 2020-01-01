@@ -52,18 +52,12 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImVoZGduczE3NjZ
 > Fail : 409
 ```json
 {
-  "message": "invaild data",
-  "data": {
-
-  }
+  "message": "invaild data"
 }
 ```
 > Fail: 500
 ```
 {
-  "message": "server error",
-  "data": {
-
-  }
+  "message": "server error"
 }
 ```
