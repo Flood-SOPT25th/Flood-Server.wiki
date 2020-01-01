@@ -84,18 +84,12 @@ category : "IT" # 북마크 카테고리 명
 > Fail : 409
 ```json
 {
-  "message": "invaild data",
-  "data": {
-
-  }
+  "message": "invaild data"
 }
 ```
 > Fail: 500
 ```
 {
-  "message": "server error",
-  "data": {
-
-  }
+  "message": "server error"
 }
 ```
