@@ -1,4 +1,4 @@
-## password 찾기
+## password 질문하기
 
 
 ```http
