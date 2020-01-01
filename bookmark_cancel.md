@@ -1,4 +1,4 @@
-## 북마크 추가
+## 북마크 취소
 > Context-type : application/json
 
 ```http
