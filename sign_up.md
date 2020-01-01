@@ -41,6 +41,14 @@ POST /auth/signup
 }
 ```
 
+> Fail : 200 email DB error
+이메일 중복 확인 중 DB 에러 났을때
+```json
+{
+    "message": "email server error."
+}
+```
+
 > Fail : 200 duplication phone number
 연락처가 중복일때
 ```json
@@ -49,11 +57,17 @@ POST /auth/signup
 }
 ```
 
+> Fail : 200 phone number DB error
+연락처가 중복 확인 중 DB 에러 났을때
+```json
+{
+    "message": "phone number server error."
+}
+```
+
 > Fail: 500 
 ```json
 {
-    "message": "server error",
-    "err": {
-    }
+    "message": "서버 에러"
 }
 ```
