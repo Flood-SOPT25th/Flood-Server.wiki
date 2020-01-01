@@ -7,7 +7,7 @@
 - [로그인](https://github.com/Flood-SOPT25th/Flood-Server/wiki/sign_in)
 - [조직 생성](https://github.com/Flood-SOPT25th/Flood-Server/wiki/create_organization)
 - [조직 가입](https://github.com/Flood-SOPT25th/Flood-Server/wiki/sign_in_organization)
-- [개인 프로필 설정](https://github.com/Flood-SOPT25th/Flood-Server/wiki/organization_profile_setting)
+- [조직내 개인 프로필 설정](https://github.com/Flood-SOPT25th/Flood-Server/wiki/organization_profile_setting)
 
 \
 []()
