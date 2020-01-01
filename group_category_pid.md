@@ -25,7 +25,7 @@ category : it
 > Sucess
 ```json 
 {
-    "message": "그룹에 대한 게시물",
+    "message": "그룹 카테고리에 대한 게시물",
     "data": {
         "groupArr": [
             {
