@@ -19,7 +19,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImVoZGduczE3NjZ
 > Sucess
 ```json 
 {
-    "message": "서버 서버",
+    "message": "그룹 리스트",
     "data": {
         "groupArr": [
             {
