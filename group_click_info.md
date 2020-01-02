@@ -37,6 +37,7 @@ groupCode : suk5b5e047712
             "name": "LG",
             "phone": "01011111111",
             "department": "개발팀",
+            "groupIcon": "https://flood-master.s3.ap-northeast-2.amazonaws.com/1577350930478.jpg",
             "groupCode": "suk5b5e047712",
             "groupImage": "https://flood-master.s3.ap-northeast-2.amazonaws.com/1577350930478.jpg",
             "__v": 0
