@@ -33,6 +33,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImVoZGduczE3NjZ
                 "name": "LG",
                 "phone": "01011111111",
                 "department": "개발팀",
+                "groupIcon": "https://flood-master.s3.ap-northeast-2.amazonaws.com/1577350930478.jpg",
                 "groupCode": "suk5b5e047712",
                 "groupImage": "https://flood-master.s3.ap-northeast-2.amazonaws.com/1577350930478.jpg",
                 "__v": 0
@@ -48,6 +49,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImVoZGduczE3NjZ
                 "phone": "010-2389-7192",
                 "department": "마케팅",
                 "groupCode": "oLAP45e09f05a",
+                "groupIcon": "https://flood-master.s3.ap-northeast-2.amazonaws.com/1577350930478.jpg",
                 "groupImage": "https://flood-master.s3.ap-northeast-2.amazonaws.com/1577709657962.jpeg",
                 "__v": 0
             },
@@ -63,6 +65,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImVoZGduczE3NjZ
                 "phone": "010-5858-5858",
                 "department": "정재팀",
                 "groupCode": "mYtlY5e0a421a",
+                "groupIcon": "https://flood-master.s3.ap-northeast-2.amazonaws.com/1577350930478.jpg",
                 "groupImage": "https://flood-master.s3.ap-northeast-2.amazonaws.com/1577730585412.png",
                 "__v": 0
             },
@@ -77,6 +80,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImVoZGduczE3NjZ
                 "phone": "010-5858-5858",
                 "department": "성곤디자인팀",
                 "groupCode": "sT9745e0a449c",
+                "groupIcon": "https://flood-master.s3.ap-northeast-2.amazonaws.com/1577350930478.jpg",
                 "groupImage": "https://flood-master.s3.ap-northeast-2.amazonaws.com/1577731227964.png",
                 "__v": 0
             },
@@ -91,6 +95,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImVoZGduczE3NjZ
                 "phone": "010-2389-7111",
                 "department": "IT",
                 "groupCode": "xzWPJ5e0ab733",
+                "groupIcon": "https://flood-master.s3.ap-northeast-2.amazonaws.com/1577350930478.jpg",
                 "groupImage": "https://flood-master.s3.ap-northeast-2.amazonaws.com/1577760563523.jpeg",
                 "__v": 0
             }
