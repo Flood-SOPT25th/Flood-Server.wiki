@@ -2,7 +2,7 @@
 
 
 ```http
-PUT /auth/profile
+POST /auth/profile
 ```
 
 \
@@ -18,7 +18,7 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRlc3QzIiwibmF
 > body
 ```json
 {
-	"image":1개만,
+	"image":1개만 or 안보내면 기본이미지,
 	"profileName":"김정재",
 	"rank":"PM" 
 }
