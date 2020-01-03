@@ -35,14 +35,14 @@ Authorization : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRlc3QyIiwibmF
     "code": "R2M8l5e05906e"
 }
 ```
-> Fail : 400 missParameter
+> Fail : 200 missParameter
 name 과 groupImage 정보가 입력이 안되었을때.
 ```json
 {
     "message": "모든 정보를 입력해 주세요"
 }
 ```
-> 409 : 조직에 가입되어있는 유저가 생성할때
+> 200 : 조직에 가입되어있는 유저가 생성할때
 ```
 {
     "message": "이미 조직이 존재합니다."
