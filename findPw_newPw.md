@@ -2,7 +2,7 @@
 
 
 ```http
-POST /auth/find/findPw/modifyPw
+PUT /auth/find/findPw/modifyPw
 ```
 
 \
